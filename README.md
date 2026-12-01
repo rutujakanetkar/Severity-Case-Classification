@@ -79,4 +79,3 @@ A structured pharmacovigilance evaluation of Adverse Drug Reactions (ADRs) class
 * **CASE-03 (Metformin — Lactic acidosis):** Classified as **Serious / Unexpected (SUSAR)**. Because it is life-threatening and unlisted in the reference safety document for the case, it requires immediate unblinding (if blinded) and **7-day expedited regulatory reporting**.
 * **CASE-04 (Atorvastatin — Mild elevated liver enzymes):** Classified as **Non-Serious / Unexpected**. Mild, isolated transaminase elevations without jaundice or coagulopathy do not meet IME criteria and are managed conservatively with scheduled hepatic panel monitoring.
 * **CASE-05 (Amlodipine — Ankle edema):** Classified as **Non-Serious / Expected**. Peripheral edema is a benign, dose-related pharmacological effect of dihydropyridine calcium channel blockers affecting adherence rather than patient survival.
-*
